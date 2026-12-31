@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Landstrich</string>
+    <string name="description">A quiet street map of where you are. Lighter when the sun is high, darker as it sets.</string>
+</resources>
